@@ -1,0 +1,1 @@
+enum CaptureSource { camera, gallery }
